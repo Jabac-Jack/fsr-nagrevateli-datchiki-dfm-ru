@@ -1,0 +1,5 @@
+# Чек-лист 03: Силиконовые клавиатуры, FPC и типовые промышленные клавиатуры
+
+1. Для задач с глубоким ходом клавиш, работой в перчатках или объёмным рельефом выбрать эластомер и тип контактной поверхности в разделе [силиконовые клавиатуры](https://www.baoshengda-tech.com/ru/silikonovye-klaviatury/).
+2. При высокой плотности трассировки и установке SMD-светодиодов непосредственно на шлейф рассмотреть [мембранные клавиатуры на FPC](https://www.baoshengda-tech.com/ru/membrannye-klaviatury-na-fpc/) или классические [мембранные клавиатуры](https://www.baoshengda-tech.com/ru/membrannye-klaviatury/).
+3. Для малых серий стандартизованных шкафов и терминалов доступны готовые [промышленные клавиатуры](https://www.baoshengda-tech.com/ru/promyshlennye-klaviatury/) (`bsd-tb001`, `bsd-pc001`, `bsd-fc001`, от 10 шт.); для заказных OEM-моделей по чертежу (включая [графические панели PET/PC](https://www.baoshengda-tech.com/ru/graficheskie-paneli/)) — от 100 шт. каждой модели ([запрос расчёта](https://www.baoshengda-tech.com/ru/zapros-ceny/)).
